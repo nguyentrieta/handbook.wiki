@@ -1,8 +1,3 @@
----
-menu: Assets Discovery
-title: Assets Discovery
-description: The reconnaissance, or information gathering, stage plays a major role during a penetration test or a bug bounty hunting. Assets Discovery helps you identify new targets within the scope. These new seeds, or domains, will broader the attack surface and provide a better understanding of the target and its infrastructure.
----
 
 # Assets Discovery
 
